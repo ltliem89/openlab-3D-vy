@@ -1,0 +1,6 @@
+{
+  "name": "OpenLab 3D — Phòng thí nghiệm Khoa học tự nhiên 3D",
+  "description": "Phòng thí nghiệm Khoa học tự nhiên 3D tương tác dành cho học sinh THCS: thực hành đo khối lượng, thể tích và khối lượng riêng trực quan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
